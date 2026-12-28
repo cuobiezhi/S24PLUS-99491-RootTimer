@@ -1,5 +1,5 @@
 # format: 1
-# kernel_release: 6.1.162-android14-11-3610365-abS9280ZCU6EZK5
+# kernel_release: 6.1.162-android14-11-3610365-abS9260ZCU6EZK5
 # symbol_count: 256
 ___ratelimit ffffffc0091069d4
 __alloc_pages ffffffc008338684
