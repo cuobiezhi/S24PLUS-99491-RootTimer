@@ -1,9 +1,9 @@
 {
   "format": 1,
   "cve": "CVE-2026-99491",
-  "release": "6.1.162-android14-11-3610365-abS9280ZCU6EZK5",
+  "release": "6.1.162-android14-11-3610365-abS9260ZCU6EZK5",
   "arch": "arm64",
-  "label": "Samsung Galaxy S24 Ultra SM-S9280 (e3q) EZK5 / 6.1.162 - OneUI 9",
+  "label": "Samsung Galaxy S24+ SM-S9260 (e2q) EZK5 / 6.1.162 - OneUI 9",
   "verified": 0,
   "page_size": 4096,
   "sym_uhid_worker": "0xffffffc008ce5338",
